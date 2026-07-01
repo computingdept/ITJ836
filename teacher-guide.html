@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Teacher Editing Guide</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="course-shell">
+    <!--
+      LEFT NAVIGATION
+      ----------------
+      These links appear on every page.
+      To add a new top-level page:
+      1. Create a new .html file, for example resources.html
+      2. Add a new <a> line below, for example:
+         <a class="nav-button" href="resources.html">Resources</a>
+      3. Add the same link to the nav section in every page.
+    -->
+    <aside class="side-nav" aria-label="Main navigation">
+      <a class="nav-button active" href="index.html">Home</a>
+      <a class="nav-button " href="r050.html">R050</a>
+      <a class="nav-button " href="r060.html">R060</a>
+      <a class="nav-button " href="r070.html">R070</a>
+    </aside>
+    <main class="main-content">
+      <section class="content-panel">
+        <h1>Teacher Editing Guide</h1>
+        <p>This page explains how to edit the website on GitHub.</p>
+
+        <h2>Adding a page</h2>
+        <ol>
+          <li>Copy an existing page, such as <strong>r070.html</strong>.</li>
+          <li>Rename it, for example <strong>resources.html</strong>.</li>
+          <li>Edit the content inside <strong>&lt;main class="main-content"&gt;</strong>.</li>
+          <li>Add the new page link to the left navigation on every HTML file.</li>
+        </ol>
+
+        <h2>Adding an image</h2>
+        <ol>
+          <li>Put the image in the <strong>assets</strong> folder.</li>
+          <li>Use a simple filename, for example <strong>r060-example.png</strong>.</li>
+          <li>Add it with an image tag.</li>
+        </ol>
+
+        <div class="blank-note">
+          Example: &lt;img class="hero-image" src="assets/r060-example.png" alt="Spreadsheet example"&gt;
+        </div>
+
+        <h2>Adding a task card</h2>
+        <div class="task-card">
+          <strong>Task title</strong>
+          Write the task explanation here.
+        </div>
+
+        <h2>Adding a link card</h2>
+        <div class="link-list">
+          <a class="content-link" href="#">Link title <small>Short description goes here.</small></a>
+        </div>
+
+        <h2>Changing colours</h2>
+        <p>Open <strong>assets/styles.css</strong> and edit the colour variables at the top of the file.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

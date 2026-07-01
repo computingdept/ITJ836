@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!--
+    BASIC PAGE SETUP
+    ----------------
+    Keep this section on every page.
+    The stylesheet link below controls the layout and design.
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>R070 SAM</title>
+
+  <!-- Shared stylesheet for all pages -->
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body>
+  <!--
+    PAGE WRAPPER
+    ------------
+    course-shell creates the two-column layout:
+    left navigation + right content area.
+  -->
+  <div class="course-shell">
+
+    <!--
+      LEFT NAVIGATION
+      ----------------
+      These links appear on every page.
+      To add a new top-level page:
+      1. Create a new .html file, for example resources.html
+      2. Add a new <a> line below, for example:
+         <a class="nav-button" href="resources.html">Resources</a>
+      3. Add the same link to the nav section in every page.
+    -->
+    <aside class="side-nav" aria-label="Main navigation">
+      <a class="nav-button " href="index.html">Home</a>
+      <a class="nav-button " href="r050.html">R050</a>
+      <a class="nav-button " href="r060.html">R060</a>
+      <a class="nav-button active" href="r070.html">R070</a>
+    </aside>
+
+    <!--
+      MAIN CONTENT AREA
+      -----------------
+      Edit the page content inside this <main> block.
+      Each page uses simple HTML only, so it is easy to edit on GitHub.
+    -->
+    <main class="main-content">
+      <!-- R070 SAM page content starts here. -->
+      <section class="content-panel">
+        <h1>R070 SAM</h1>
+        <p>Sample assessment material page ready for task summaries and future videos.</p>
+
+        <div class="task-list">
+          <div class="task-card">
+            <strong>Task summary page</strong>
+            Break the assignment into planning, making, testing and review sections.
+          </div>
+
+          <div class="task-card">
+            <strong>Future videos</strong>
+            Add a short how-to video for each task as you create them.
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

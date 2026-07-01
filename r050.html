@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!--
+    BASIC PAGE SETUP
+    ----------------
+    Keep this section on every page.
+    The stylesheet link below controls the layout and design.
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>R050</title>
+
+  <!-- Shared stylesheet for all pages -->
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body>
+  <!--
+    PAGE WRAPPER
+    ------------
+    course-shell creates the two-column layout:
+    left navigation + right content area.
+  -->
+  <div class="course-shell">
+
+    <!--
+      LEFT NAVIGATION
+      ----------------
+      These links appear on every page.
+      To add a new top-level page:
+      1. Create a new .html file, for example resources.html
+      2. Add a new <a> line below, for example:
+         <a class="nav-button" href="resources.html">Resources</a>
+      3. Add the same link to the nav section in every page.
+    -->
+    <aside class="side-nav" aria-label="Main navigation">
+      <a class="nav-button " href="index.html">Home</a>
+      <a class="nav-button active" href="r050.html">R050</a>
+      <a class="nav-button " href="r060.html">R060</a>
+      <a class="nav-button " href="r070.html">R070</a>
+    </aside>
+
+    <!--
+      MAIN CONTENT AREA
+      -----------------
+      Edit the page content inside this <main> block.
+      Each page uses simple HTML only, so it is easy to edit on GitHub.
+    -->
+    <main class="main-content">
+      <!-- R050 page content starts here. -->
+      <section class="content-panel">
+        <h1>R050: IT in the Digital World</h1>
+        <p>This is the examined theory unit.</p>
+
+        <!-- Edit the bullet list below to change the student summary. -->
+        <ul>
+          <li>Understand the main theory content from the specification.</li>
+          <li>Revise Topic Area 1 design tools and HCI because these support R060 and R070.</li>
+          <li>Practise exam questions using OCR assessment materials.</li>
+          <li>Use the R050 booklet when it is ready.</li>
+        </ul>
+
+        <!-- Placeholder note for resources that are not ready yet. -->
+        <div class="blank-note">Booklet placeholder: add your R050 booklet file when it is ready.</div>
+
+        <!-- Action buttons. Add more links by copying one of the <a> lines. -->
+        <div class="action-row">
+          <a class="action-link secondary" href="https://www.ocr.org.uk/Images/610951-specification-cambridge-nationals-it-j836.pdf" target="_blank" rel="noopener">Specification</a>
+          <a class="action-link secondary" href="https://www.ocr.org.uk/qualifications/cambridge-nationals/it-level-1-2-j836/assessment/" target="_blank" rel="noopener">Past papers</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
